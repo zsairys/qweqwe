@@ -3,32 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\sairy\\source\\repos\\pis1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|solutionrelative:pis1\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|solutionrelative:pis1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9E5B7CA4-0767-4418-92EE-6AC9DF24315D}|pis1.Tests\\pis1.Tests.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1.tests\\ratemanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E5B7CA4-0767-4418-92EE-6AC9DF24315D}|pis1.Tests\\pis1.Tests.csproj|solutionrelative:pis1.tests\\ratemanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E5B7CA4-0767-4418-92EE-6AC9DF24315D}|pis1.Tests\\pis1.Tests.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1.tests\\ratetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E5B7CA4-0767-4418-92EE-6AC9DF24315D}|pis1.Tests\\pis1.Tests.csproj|solutionrelative:pis1.tests\\ratetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E5B7CA4-0767-4418-92EE-6AC9DF24315D}|pis1.Tests\\pis1.Tests.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1.tests\\exchangertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E5B7CA4-0767-4418-92EE-6AC9DF24315D}|pis1.Tests\\pis1.Tests.csproj|solutionrelative:pis1.tests\\exchangertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1\\ratemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|solutionrelative:pis1\\ratemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1\\exchanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|solutionrelative:pis1\\exchanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1\\rate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|solutionrelative:pis1\\rate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|c:\\users\\sairy\\source\\repos\\pis1\\pis1\\pis1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45BD2EDF-1FA1-46CA-AF76-DF4486AEB641}|pis1\\pis1.csproj|solutionrelative:pis1\\pis1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,85 +34,52 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\README.md",
+              "RelativeDocumentMoniker": "pis1\\README.md",
+              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\README.md",
+              "RelativeToolTip": "pis1\\README.md",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-13T09:48:08.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ExchangerTests.cs",
-              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1.Tests\\ExchangerTests.cs",
-              "RelativeDocumentMoniker": "pis1.Tests\\ExchangerTests.cs",
-              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1.Tests\\ExchangerTests.cs",
-              "RelativeToolTip": "pis1.Tests\\ExchangerTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T10:56:12.37Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "RateManager.cs",
-              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\RateManager.cs",
-              "RelativeDocumentMoniker": "pis1\\RateManager.cs",
-              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\RateManager.cs",
-              "RelativeToolTip": "pis1\\RateManager.cs",
-              "ViewState": "AgIAAKIAAAAAAAAAAAAiwIoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-27T07:12:17.812Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RateManagerTests.cs",
-              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1.Tests\\RateManagerTests.cs",
-              "RelativeDocumentMoniker": "pis1.Tests\\RateManagerTests.cs",
-              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1.Tests\\RateManagerTests.cs",
-              "RelativeToolTip": "pis1.Tests\\RateManagerTests.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAkwC8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T11:36:00.938Z"
+              "Title": "pis1.csproj",
+              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\pis1.csproj",
+              "RelativeDocumentMoniker": "pis1\\pis1.csproj",
+              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\pis1.csproj",
+              "RelativeToolTip": "pis1\\pis1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T09:38:16.38Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "RateTests.cs",
-              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1.Tests\\RateTests.cs",
-              "RelativeDocumentMoniker": "pis1.Tests\\RateTests.cs",
-              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1.Tests\\RateTests.cs",
-              "RelativeToolTip": "pis1.Tests\\RateTests.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwCsAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-28T11:08:42.922Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Exchanger.cs",
-              "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\Exchanger.cs",
-              "RelativeDocumentMoniker": "pis1\\Exchanger.cs",
-              "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\Exchanger.cs",
-              "RelativeToolTip": "pis1\\Exchanger.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAxwCIAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-27T07:14:37.113Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "Rate.cs",
               "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\Rate.cs",
               "RelativeDocumentMoniker": "pis1\\Rate.cs",
               "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\Rate.cs",
               "RelativeToolTip": "pis1\\Rate.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAmwBkAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAxwBgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-27T07:14:12.461Z"
+              "WhenOpened": "2026-09-27T07:14:12.461Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\Program.cs",
               "RelativeDocumentMoniker": "pis1\\Program.cs",
               "ToolTip": "C:\\Users\\sairy\\source\\repos\\pis1\\pis1\\Program.cs",
               "RelativeToolTip": "pis1\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAIYAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwBsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-21T12:14:03.805Z",
               "EditorCaption": ""

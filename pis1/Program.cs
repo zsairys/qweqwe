@@ -1,6 +1,9 @@
 ﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Runtime;
+
 
 namespace pis1
 {
@@ -22,6 +25,7 @@ namespace pis1
                 Console.WriteLine("6. Сохранить курсы в файл");
                 Console.WriteLine("0. Выйти");
                 Console.WriteLine();
+
 
                 var choice = Console.ReadLine();
 
