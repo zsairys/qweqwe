@@ -13,8 +13,8 @@ namespace pis1
         public Rate(string v1, string v2, double course, DateTime date,
                     bool isActive = true)
         {
-            From = v1;
-            To = v2;
+            From = v1.Trim().ToUpperInvariant();
+            To = v2.Trim().ToUpperInvariant();
             Course = course;
             Date = date;
             IsActive = isActive;
@@ -34,12 +34,13 @@ namespace pis1
 
         public virtual double Convert(double amount, string from, string to)
         {
-            if (From.ToUpper() == from.ToUpper() &&
-                To.ToUpper() == to.ToUpper())
+            from = from.Trim().ToUpperInvariant();
+            to = to.Trim().ToUpperInvariant();
+
+            if (From == from && To == to)
                 return amount / Course;
 
-            if (From.ToUpper() == to.ToUpper() &&
-                To.ToUpper() == from.ToUpper())
+            if (From == to && To == from)
                 return amount * Course;
 
             throw new Exception($"Курс {From}->{To} не подходит для {from}->{to}");

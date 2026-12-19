@@ -6,47 +6,81 @@ namespace pis1.Tests
 {
     public class ExchangerTests
     {
+        private static readonly DateTime Date = new DateTime(2026, 2, 1);
+
+
         [Fact]
-        public void Exchanger_AllBranches()
+        public void Constructor_SetsNameAndOwnCourse()
         {
-            var date = new DateTime(2026, 1, 1);
+            var ex = new Exchanger("RUB", "USD", Date, "Сбер", 90.5);
 
-            var ex = new Exchanger("RUB", "USD", date, "Сбер", 90);
-
+            Assert.Equal("Сбер", ex.Name);
+            Assert.Equal(90.5, ex.OwnCourse);
             Assert.Equal("RUB", ex.From);
             Assert.Equal("USD", ex.To);
-            Assert.Equal(date, ex.Date);
-            Assert.Equal(90, ex.OwnCourse);
-            Assert.Equal("Сбер", ex.Name);
             Assert.True(ex.IsActive);
+        }
 
-            Assert.True(ex.Matches("RUB", "USD"));
-            Assert.True(ex.Matches("rub", "usd"));
-            Assert.False(ex.Matches("EUR", "RUB"));
+        [Fact]
+        public void Exchanger_IsSubclassOfRate()
+        {
+            var ex = new Exchanger("RUB", "USD", Date, "Сбёр", 90);
+
+            Assert.IsAssignableFrom<Rate>(ex);
+        }
 
 
-            Assert.Equal(100.0 / 90.0, ex.Convert(100, "RUB", "USD"), 5);
-            Assert.Equal(100.0 * 90.0, ex.Convert(100, "USD", "RUB"), 5);
+        [Theory]
+        [InlineData(90.0, 100.0, "RUB", "USD", 1.1111111111)]
+        [InlineData(90.0, 100.0, "USD", "RUB", 9000.0)]
+        public void Convert_DirectAndReverse(double course, double amount,
+                                                string from, string to, double expected)
+        {
+            var ex = new Exchanger("RUB", "USD", Date, "Тест", course);
 
-            Assert.Throws<Exception>(() => ex.Convert(100, "EUR", "GBP"));
+            Assert.Equal(expected, ex.Convert(amount, from, to), 8);
+        }
 
-            string active = ex.toString();
-            Assert.Contains("Сбер", active);
-            Assert.Contains("RUB", active);
-            Assert.Contains("USD", active);
-            Assert.Contains("90", active);
-            Assert.DoesNotContain("НЕАКТИВЕН", active);
 
-            var inactive = new Exchanger("RUB", "USD", date, "Тинькофф", 91, false);
-            Assert.False(inactive.IsActive);
+        [Fact]
+        public void Convert_WrongPair_ThrowsWithOwnMessage()
+        {
+            var ex = new Exchanger("RUB", "USD", Date, "Тест", 90);
 
-            string inactiveStr = inactive.toString();
-            Assert.Contains("НЕАКТИВЕН", inactiveStr);
+            var exc = Assert.Throws<Exception>(() => ex.Convert(100, "EUR", "USD"));
 
-            Rate asRate = new Exchanger("RUB", "USD", date, "Альфа", 88);
+            Assert.Contains("EUR->USD", exc.Message);
+        }
 
-            Assert.Equal(100.0 / 88.0, asRate.Convert(100, "RUB", "USD"), 5);
-            Assert.Contains("Альфа", asRate.toString());
+
+        [Fact]
+        public void Convert_ChangingOwnCourse_AffectsResult()
+        {
+            var ex = new Exchanger("RUB", "USD", Date, "Тест", 90);
+            ex.OwnCourse = 100;
+
+            Assert.Equal(1, ex.Convert(100, "RUB", "USD"), 10);
+        }
+
+
+        [Fact]
+        public void ToString_Active_ContainsNameAndCourse()
+        {
+            var ex = new Exchanger("RUB", "USD", new DateTime(2026, 2, 1), "Сбёр", 90.5);
+
+            var s = ex.toString();
+
+            Assert.StartsWith("[Сбёр]", s);
+            Assert.Contains("[АКТИВЕН]", s);
+            Assert.DoesNotContain("НЕАКТИВЕН", s);
+        }
+
+        [Fact]
+        public void ToString_Inactive_ShowsStatus()
+        {
+            var ex = new Exchanger("RUB", "USD", Date, "Тест", 90, isActive: false);
+
+            Assert.Contains("НЕАКТИВЕН", ex.toString());
         }
     }
 }

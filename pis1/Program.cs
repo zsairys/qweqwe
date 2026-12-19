@@ -1,8 +1,6 @@
 ﻿using System;
-using System;
 using System.Collections.Generic;
 using System.Globalization;
-using System.Runtime;
 
 
 namespace pis1
@@ -28,6 +26,8 @@ namespace pis1
 
 
                 var choice = Console.ReadLine();
+                if (choice == null)
+                    return;
 
                 switch (choice)
                 {
@@ -48,6 +48,7 @@ namespace pis1
             Console.WriteLine("Введите курс ЦБ: VAL VAL 0,0 2026.01.01");
             Console.Write("Ввод: ");
             string input = Console.ReadLine();
+            if (input == null) return;
 
             try
             {
@@ -60,7 +61,7 @@ namespace pis1
 
                 string v1 = parts[0];
                 string v2 = parts[1];
-                double c = double.Parse(parts[2].Replace('.', ','));
+                double c = ParseNumber(parts[2]);
                 DateTime date = DateTime.ParseExact(parts[3], "yyyy.MM.dd",
                                                     CultureInfo.InvariantCulture);
 
@@ -99,6 +100,7 @@ namespace pis1
             Console.WriteLine("Введите обменник: VAL VAL 2026.01.01 \"Название\" 0,0");
             Console.Write("Ввод: ");
             string input = Console.ReadLine();
+            if (input == null) return;
 
             try
             {
@@ -126,7 +128,7 @@ namespace pis1
                 string v2 = parts[1];
                 DateTime date = DateTime.ParseExact(parts[2], "yyyy.MM.dd",
                                                     CultureInfo.InvariantCulture);
-                double ownCourse = double.Parse(after.Replace('.', ','));
+                double ownCourse = ParseNumber(after);
 
                 var ex = new Exchanger(v1, v2, date, name, ownCourse);
                 manager.AddExchanger(ex);
@@ -167,10 +169,14 @@ namespace pis1
             }
 
             Console.Write("Валюта, из которой конвертируем: ");
-            string from = Console.ReadLine().Trim();
+            string fromInput = Console.ReadLine();
+            if (fromInput == null) return;
+            string from = fromInput.Trim();
 
             Console.Write("Валюта, в которую конвертируем: ");
-            string to = Console.ReadLine().Trim();
+            string toInput = Console.ReadLine();
+            if (toInput == null) return;
+            string to = toInput.Trim();
 
             Rate converter;
             string who;
@@ -192,8 +198,10 @@ namespace pis1
             }
 
             Console.Write("Сумма: ");
-            if (!double.TryParse(Console.ReadLine().Replace('.', ','), out double amount)
-                || amount <= 0)
+            string amountInput = Console.ReadLine();
+            if (amountInput == null ||
+                !TryParseNumber(amountInput, out double amount) ||
+                !double.IsFinite(amount) || amount <= 0)
             {
                 Console.WriteLine("Неверная сумма");
                 return;
@@ -226,7 +234,9 @@ namespace pis1
         static void HandleLoad()
         {
             Console.Write("Путь к файлу: ");
-            string path = Console.ReadLine().Trim();
+            string pathInput = Console.ReadLine();
+            if (pathInput == null) return;
+            string path = pathInput.Trim();
 
             try
             {
@@ -243,6 +253,33 @@ namespace pis1
             }
         }
 
+        // Accept both decimal separators regardless of the machine's current culture.
+        static double ParseNumber(string value)
+        {
+            if (!TryParseNumber(value, out double result) || !double.IsFinite(result))
+                throw new FormatException("Неверное числовое значение");
+            return result;
+        }
+
+        static bool TryParseNumber(string value, out double result)
+        {
+            const NumberStyles styles = NumberStyles.Float;
+            if (double.TryParse(value, styles, CultureInfo.InvariantCulture, out result))
+                return true;
+
+            if (double.TryParse(value, styles, CultureInfo.CurrentCulture, out result))
+                return true;
+
+            // The console examples use a comma as the decimal separator. Normalize it
+            // so those inputs also work when the application runs under an en-US culture.
+            if (value != null && value.Contains(',') && !value.Contains('.'))
+                return double.TryParse(value.Replace(',', '.'), styles,
+                                       CultureInfo.InvariantCulture, out result);
+
+            result = 0;
+            return false;
+        }
+
         static void HandleSave()
         {
             if (manager.IsEmpty())
@@ -252,7 +289,9 @@ namespace pis1
             }
 
             Console.Write("Путь к файлу для сохранения: ");
-            string path = Console.ReadLine().Trim();
+            string pathInput = Console.ReadLine();
+            if (pathInput == null) return;
+            string path = pathInput.Trim();
 
             try
             {

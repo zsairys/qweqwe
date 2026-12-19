@@ -18,18 +18,19 @@ namespace pis1
 
         public override string toString()
         {
-            string status = IsActive ? "" : " [НЕАКТИВЕН]";
-            return $"[{Name}] {From}-{To}: курс {OwnCourse} на {Date:yyyy.MM.dd}{status}";
+            string status = IsActive ? "[АКТИВЕН]" : " [НЕАКТИВЕН]";
+            return $"[{Name}] {From}-{To}: курс {OwnCourse} на {Date:yyyy.MM.dd} {status}";
         }
 
         public override double Convert(double amount, string from, string to)
         {
-            if (From.ToUpper() == from.ToUpper() &&
-                To.ToUpper() == to.ToUpper())
+            from = from.Trim().ToUpperInvariant();
+            to = to.Trim().ToUpperInvariant();
+
+            if (From == from && To == to)
                 return amount / OwnCourse;
 
-            if (From.ToUpper() == to.ToUpper() &&
-                To.ToUpper() == from.ToUpper())
+            if (From == to && To == from)
                 return amount * OwnCourse;
 
             throw new Exception($"Курс {From}-{To} не подходит для {from}->{to}");

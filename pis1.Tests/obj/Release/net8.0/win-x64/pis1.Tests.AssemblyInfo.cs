@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pis1.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb20f39078af08809e1606a3f4c89f5a9ea24f4d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e286501dbd749cd2631439216e9d21f7526d4e3e")]
 [assembly: System.Reflection.AssemblyProductAttribute("pis1.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pis1.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
